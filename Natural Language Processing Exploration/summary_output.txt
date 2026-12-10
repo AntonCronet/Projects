@@ -1,0 +1,240 @@
+ This thesis examines the robustness of Andersson’s (2019) Synthetic Control Method (SCM) estimate of Sweden’�s 1990 carbon tax effect on transport-sector CO2 emissions . Because SCM estimates are sensitive to researcher discretion in donor pool and covariate selection,  this sensitivity is addressed in three stages. First, the discretion-free benchmark proposed by Ferman et al. (2020) replaces the benchmark proposed .
+
+ Andersson’s selected covariates with the full pre-treatment  outcome path, confirm the result is not based on cherry-picked predictors . Andersson's findings suggest the finding is robust to variation in specification, donor pool, and estimation method . Together, these results suggest Andersson found is robust to variation  in specification in specification and donor pool .
+
+ 3 Methodology, 3.1 Synthetic Control Method and 3.3 Synthetic Difference-in-Differences . 4 Data and Empiratic Strategy . 4.1 Data Sources and Sample Construction . 5 Results and Comparative Analysis . 5.1 Reproduction of Andersson (2019)
+
+ The main causes of climate change are greenhouse gases in the atmosphere, mainly carbon dioxide (CO2), which is released as part of fossil fuel combustion . Policies aimed at mitigating climate change tax these CO2 emitting fuels in order to make alternatives more economically competitive . Sweden introduced a fuel tax in 1990, followed by a broader CO2 tax in 1991 (Andersson, 2019)
+
+ 30% of global greenhouse gas emissions  covered by a direct carbon pricing policy (World Bank, 2026) By looking at the case of Sweden,  much can be learned about how to quantify the effectiveness of such policies . Emissions, energy consumption, and household behaviour are affected by many factors, including economic growth, technological progress, and even externalities such as global energy prices .
+
+ The Synthetic Control Method (SCM) was published by Alberto Abadie et al. in the early 2000s . Each state has its own policies and  market dynamics over time . Measurement of a policy at the country level is much more challenging with regard to a causal estimate . Despite there being no control group, there remains a lot of information to be gathered in neighbouring countries as a whole .
+
+ SCM is a way to estimate causal effects in settings where constructing a credible control group is otherwise difficult (Abadie & Gardeazabal, 2003; Abadie et al. 2010) The method works by constructing a weighted combination of untreated units drawn from a donor pool . The identifying assumption is that, in the absence of treatment, the synthetic control would have followed the same trajectory of the treated unit .
+
+ One of the earliest causal evaluations of the carbon tax was conducted  by Andersson (2019) Andersson argues that this approach relies on a difficult-to-defend parallel trends assumption in macroeconomic setting . Instead, he applies the synthetic control method to construct a data-driven counterfactual for Sweden from a weighted  combination of donor countries .
+
+ The goal of this thesis is to reproduce the results presented in Andersson (2019), as well as evaluate the robustness of those findings in light of recent developments in the synthetic control  literature . The thesis addresses the following research questions: To what extent are the estimated effects of Sweden’s carbon tax reported by Andersson  (2019) robust to alternative synthetic control specifications and alternative specifications .
+
+ Analysis considers three methodological extensions to Andersson’s original design . SCM requires the researcher to select which pre-treatment periods to include as predictors . The composition of the donor  pool also involves researcher judgement . Andersson excludes several countries on subjective  grounds of comparability .
+
+ The augmented synthetic control method (Ben-Michael et al., 2021) relaxes SCM’s convex weighting restrictions through a regularisation parameter that is designed to improve estimation when the standard SCM cannot closely reproduce the treated unit . Third, synthetic  difference-in-differences (Arkhangelsky et al. 2021) is employed as both a robustness check  3  and a methodological comparison .
+
+ The study explores the impact of Sweden’s carbon tax on emissions in Sweden . The findings are analysed by Andersson (2019) and recent methodological extensions . The study concludes that carbon taxes are grounded in the concept of Pigouvian taxation, where a levy is  imposed on activities that generate negative externalities .
+
+ By pricing the cost of carbon into the market, the tax compels private actors to internalise the environmental costs of their emissions . The intended outcome is to discourage the use of carbon-intensive fuels and incentivise substitution toward  cleaner alternatives . The tax is scaled  according to the carbon content of different fuels .
+
+ EU ETS established a market for emission allowances in the EU . Under the system, a fixed cap is placed on total emissions, while firms can trade allowances according to their demand for permits . This creates a market-based carbon price, incentivising  firms to reduce emissions where it is most cost-effective .
+
+ As carbon taxes were implemented across Nordic countries through the early 1990s, researchers  began incorporating empirical data into their simulation frameworks . Bruvoll and Larsen (2004) provide an early example, examining the effect  of Norway’s 1991 carbon tax on greenhouse gas emissions using data from 1990 to 1999 .
+
+ Carbon tax had modest direct effect, reducing CO2 emissions by 2.3 percent . Early studies focused on simulating counterfactual scenarios rather than estimating  treatment effects . CGE models resolve this through structural assumptions . DID resolves it by appealing to a control group of  similar countries .
+
+ Sweden was among the first countries to introduce an explicit carbon tax as part of its climate policy . Andersson (2019) addresses this directly by introducing the synthetic control method to the carbon tax literature . Early evaluations were largely descriptive and faced methodological limitations that constrained  causal inference .
+
+ Bohlin’s analysis relies mainly on qualitative comparisons to assess changes in fuel use and emissions across sectors . The results acknowledge that concurrent policies prevent  clean causal identification . Using OECD evaluation criteria, Bohlin examines the tax’�s effects on  biofuel substitution and CO2 emissions in district heating between 1990 and 1995 .
+
+ For Sweden, Lin and Li find a negative but statistically insignificant effect of the carbon tax on per-capita CO2 emission growth . Andersson (2019) argues that this approach has important limitations . Identification relies on the assumption that treated and control countries would have followed  similar emissions trends in the absence of the policy .
+
+ The DID framework does not provide a transparent way to assess  whether the control group represents a credible counterfactual for Sweden . The SCM constructs a weighted com-  bination of donor countries chosen to reproduce Sweden’s pre-treatment characteristics and  emissions trajectory .
+
+ Synthetic Control Method was originally proposed by Abadie and Gardeazabal (2003) The method was designed to estimate the effects  of aggregate interventions . The method belongs to the family of comparative case study designs . The following sections introduce the SCM framework and subsequent  methodological developments designed to address its limitations .
+
+ SCM is a systematic framework for constructing a counterfactual while preserving the ability to incorporate substantive knowledge about the units under study . SCM should not be interpreted as a purely statistical replacement for qualitative case selection . The synthetic control provides both a quantitative estimate and a transparent comparison through which researchers can examine the contribution of individual donor units to the estimated control .
+
+ SCM is one such approach by using observed pre-treatment outcomes to construct a comparison unit that is specifically tailored to the treatment unit . The resulting synthetic control represents the estimated counterfactual outcome that  would have occurred in the absence of treatment . The treatment effect is then calculated as the  9   difference between the observed outcome of the treated unit and the outcome of its synthetic  counterpart after the intervention .
+
+ Using Abadie et al. (2010) notation, J denotes the number of donor units, and consequently  there are J + 1 units in total observed over T periods . For each unit j and time period t, we observe  the outcome Yjt, as well as a vector of k pre-intervention predictors X1j, Xkj, . . . The underlying covariates may vary over time, but they enter the SCM optimisation as pre-
+
+ Synthetic control method is based on the observation that a combination of units in the donor pool may approximate the characteristics of the treated unit substantially better than any single unaffected unit alone . A synthetic control is defined as a weighted average of the units  in the  donor pool, represented by a J × 1 vector of weights . The weights are restricted to be non-negative and sum to one .
+
+ The SCM involves a nested optimisation over two sets of weights . In the outer loop, predictor  importance weights V = (v1, . . . vk) are chosen to minimise the mean squared prediction error (MSPE) of the synthetic control over the pre-intervention periods . The inner loop selects donor weights W ∗ = (w∗  2,  w∗ vk), and W∗ wj(V )Yj
+
+ The validity of SCM rests on a linear factor model for the untreated potential outcome of every unit, including the treated unit in the absence of treatment, is generated by this structure . The term ‘tµj’ is central: it allows  unobserved confounders to affect units .
+
+ The factor model belongs to a broader class of statistical models that uncover latent common forces from the co-movement of observed outcomes (Bai & Ng, 2002) If multiple countries  move together over time in ways unexplained by the covariates, this is evidence of a shared latent  factor . SCM handles time-varying  factors indirectly: Abadie et al. (2010) show that if the donor weights produce a good fit on a sufficiently long sequence of pre
+
+ The synthetic control method represents a methodological improvement over naive before-and-after comparisons and standard difference-in-differences approaches . The bias of the estimator is bounded by a term that  vanishes as the number of pre-treatment periods grows . The following limitations apply to the standard SCM framework, and evaluating the robustness of these findings requires identifying the situations in which SCM may be vulnerable to misspecification or violations of its underlying assumptions .
+
+ The validity of the SCM estimator rests on how well the synthetic control reproduces the treated  unit’s pre-intervention outcome trajectory . The feasible set of donor weights forms a convex hull: the set of all convex combinations of donor units . Abadie et al. (2010) highlight that the solution may not be exactly possible through the combination of weights, specifically since they are constrained to be positive and sum to 1 .
+
+ A large discrepancy on any predictor is evidence that the convex hull condition is not satisfied in that dimension of the covariate space . A large MSPE is direct evidence that no convex combination of donor units adequately spans the treated unit’s outcome  trajectory .
+
+ There is no guarantee that the treatment effect estimate  estimate ˆτ1t is stable across plausible alternative donor pools . Even when pre-treatment fit is satisfactory, the convex combination of donor weights in equa-  tion (3.2) may assign positive weight to positive weight . The standard SCM framework provides no systematic way to assess or guard against this sensitivity .
+
+ The pre-treatment matching crite-  rion in equation (3.5) is the only guard against this: a unit receives positive weight only if its  inclusion reduces  inclusion reducing  covate balance . With a larger donor pool, there are more opportunities for a dissimilar unit to reduce the distance without being a genuine structural match . Abadie et al. recommend restricting the donor pool to structurally similar units as the practical remedy .
+
+ The primary inferential tool in the SCM framework is permutation-based placebo testing . The strength of this approach depends directly on the number of available donor units J . With a donor pool of size J, the minimum achievable p-value under a one-sided test is 1 J+1 . A small donor pool can make it impossible to achieve conventional significance thresholds .
+
+ SCM relaxes the strict parallel trends assumption of DID by allowing unobserved con-  founders to have time-varying effects . The residual requirement is that whatever structural relationship exists between the  treated unit and the synthetic control in the pre-treatment period continues to hold post-treatment . This cannot be tested directly, since the treated unit is no longer observed under the no-treatment regime after T0 .
+
+ The ASCM was proposed by Ben-Michael et al. (2021) as an extension of SCM to settings where  perfect or near-perfect pre-treatment fit is not achievable . The standard SCM objective sums the squared prediction error  uniformly across all pre-treated periods T0. This treats every period as equally informative .
+
+ ASCM constructs the standard synthetic control using SCM weights . It estimates the bias resulting from imperfect pre-treatment fit and subtracts  this from the SCM estimate . The ASCM estimator for the counterfactual outcome of the treated unit is: ˆY aug 1T .
+
+ The first term is identical to the standard SCM estimator: a weighted average of the donor  units’ observed post-treatment outcomes . The second term is a bias correction. It compares  16    the outcome model’s prediction for the treated unit, ˆm1T, with the SCM-weighted average of  the outcomes for the donor units .
+
+ Ridge ASCM can be interpreted as starting from the original SCM weights and adjusting them based on the remaining pre-treatment imbalance . The adjustment  depends on the imbalance vector X1 − X ′  0ˆγscm, which measures the difference between the  treated unit and its synthetic control in pre-treated characteristics .
+
+ Unlike SCM, augmented weights are not constrained to be non-negative or to sum to one . This relaxation allows ASCM to move beyond purely convex combinations of donor units . It improves pre-treatment fit in settings where standard SCM cannot closely match the treated unit’s trajectory .
+
+ ASCM can reduce this imbalance through extrapolation combined with the bias cor-  rection term . This is particularly relevant in settings with weak or non-linear pre-treatment trends . SCM is restricted to convex combinations of donor units, the synthetic control may place weight on units that are structurally dissimilar to the treated unit .
+
+ The SDID estimator was introduced by Arkhangelsky et al. (2021) as a method that combines  key features of SCM and DID . The motivation behind SDID is that each method addresses a different source of bias . Difference-in-differences removes bias arising from time-invariant differences between treated and control units through differencing .
+
+ SDID seeks to balance the treated and control units across units and across time . Like SCM, SDID is motivated by a latent factor model for potential outcomes . The parameter of interest is the average treatment effect for treated units in post-treatment periods . The SDID estimator can be written as: ˆτ SDID = (ω′  trYtr,postλpost − ω′)
+
+ Equation (3.10) can be interpreted as a weighted difference-in-differences estimator . The defining feature of SDID is the simultaneous use of unit and time weights . The unit weights are conceptually similar to those used in SCM . Unlike conventional DID, the comparison is performed using optimally chosen weights rather than simple averages .
+
+ SDID constructs time weights over the pre-treatment period . The method assigns larger weights to periods  whose outcome levels most closely resemble those immediately prior to treatment . The identifying logic rests on the latent factor model in Equation (3.9), under Equation 3.9 . Together, these two weighting schemes create  double robustness .
+
+ SDID does not assume parallel trends holds in the data as given, but instead constructs a weighted comparison for which it approximately holds . Kranz (2022) proposes that untreated outcomes are driven by unobserved common factors that vary over time and affect units het-  erogeneously .
+
+ Unlike SCM, SDID does not rely exclusively on reproducing the treated unit’s pre-treatment  outcome level through a weighted combination of donor units . Instead, it places greater emphasis  on matching the evolution of outcomes over time than on exactly reproducing   outcome levels . The estimated counterfactual is permitted to differ from the  treated unit by a constant additive term, provided that both follow  similar underlying trends .
+
+ SDID further extends the SCM framework by estimating time weights alongside donor weights . Rather than treating all pre-treatment periods as equally informative, the estimator assigns greater weight to periods that are more predictive of post-treatment outcomes . This allows SDID to perform well even when no convex combination of donor countries closely reproduces the treated unit .
+
+ Sweden provides a suitable setting for SCM due to the availability of a long pre-treatment period and a pool of potential donor countries . The dataset covers 1960 to 2005, providing thirty years of observations . The outcome variable is CO2 emissions from the transport sector, measured in metric tons per capita  per year .
+
+ The World Bank database starts from 1960, and the last used date is 2005 . This is due to widespread CO2 taxes across Europe that were levied from 2005 with the introduction of the EU ETS (European Commission, 2026) Despite there being data after this period, the treatment  effect of Sweden’s initial CO2 tax would be confounded by this structural tax change .
+
+ The treatment consists of two sequential policy changes: the extension  of VAT to transport fuels in March 1990, followed by the introduction of a carbon dioxide tax in January 1991 . The analysis focuses exclusively on CO2 emissions from the transport sector . Industry and agriculture received substantially reduced rates due to concerns  about international competitiveness .
+
+ Using economy-wide emissions as the outcome variable would combine treated and untreated sectors in a single measure, diluting the estimated treatment effect and biasing results toward zero . The credibility of the synthetic control depends not only on the fit achieved in the pre-treatment period, but on the composition of the donor pool from which that fit is constructed . The initial 23   sample consists of the 24 OECD member states in 1990 plus Poland, which joined the OECD in 1996 .
+
+ Finland, Norway, and the Netherland are excluded from all specifications estimated in this thesis . Austria and Lux-  embourg are excluded because transport fuel sales are heavily influenced by cross-border fuel purchasing, referred to as fuel tourism, causing transport emissions to reflect demand from neighbouring countries rather than domestic transport activity .
+
+ Andersson excludes Luxembourg from the donor pool . Ireland and Turkey are excluded on the grounds that they are structurally dissimilar to Sweden . The same reasoning applies to Austria and Austria . Andersson is retained  in the extended donor pool used in this thesis to represent a more naive donor selection and to explore the sensitivity of the estimates .
+
+ Extended specification reintroduces Austria, Luxembourg, Ireland, and Turkey, increasing the donor pool from 14 to 18 control countries . Different researchers could therefore construct different donor pools while satisfying the assumptions of SCM. assumptions of the method . The resulting donor weights remain largely unchanged, with only a small positive weight assigned to the United Kingdom .
+
+ The estimated emissions reductions are neither driven by the exclusion of countries from the donor pool nor by the influence of any individual donor country . The unrestricted donor pool contains countries that experienced their own transport fuel tax reforms during the sample period and therefore do not satisfy the identifying assumptions required of valid donor units . The extended donor  pool considered in this thesis isolates the  treatment effect estimates that are  similar to those obtained using the restricted donor pool .
+
+ SCM is a relatively recent method that continues to develop . Ferman et al. (2020) show that when a researcher is free to select which pre-treatment outcome lags to include as special predictors, the synthetic  control estimator can be susceptible to cherry-picking results .
+
+ Andersson’s specification includes lagged transport CO2 emissions for 1970, 1980, and 1989 alongside four eco-  nomic and demographic covariates . Ferman et al. (2020) recommend a discretion-free benchmark specification as a partial rem-  edy .
+
+ Andersson’s analysis includes the following three tests . Placebo-in-Space tests assess whether the estimated treatment effect for Sweden is unusually large relative to the effects that would be obtained if each donor country were treated as if it had received the intervention in Sweden .
+
+ For each donor country, the same synthetic control procedure is repeated, producing a distribution of placebo treatment effects against which  Sweden’s estimated effect can be compared . The precision of the p-value is limited by donor pool size . With 15 total units, the smallest attainable p-values is therefore 1  15 ≈ 0.067, while with 19 units in the extended donor pool it is 1  19 ≉ 0.053 .
+
+ Andersson (2019) notes that this cutoff is arbitrary and instead recommends the post- to pre-treatment MSPE ratio proposed by Abadie et al. (2010) This ratio evaluates Sweden’s post-treatment divergence relative to its own pre-treated fit, avoiding reliance on an externally chosen threshold .
+
+ Each donor country is removed from the donor pool one at a time, and the synthetic control is re-estimated using the remaining units . This assesses whether the baseline results depend disproportionately on any single donor country . If the estimated counterfactual path or treatment  effect changes substantially when a particular donor is excluded, this suggests that the findings are not robust to changes in the  donor pool .
+
+ For SDID, the donor weights should be interpreted differently,  as they are estimated jointly with time weights . In each method, the  donor weights describe  the contribution of each country to the synthetic counterfactual for Sweden . ASCM also balances pre-treatment  outcomes and auxiliary covariates, but incorporates these variables additionally through a ridge-based approach .
+
+ Andersson’s SCM specification places  weight on three manually selected pre-treatment years (1970, 1980, and 1989) whereas the FPP benchmark balances every pre-treated year . By contrast, SDID estimates time weights, λt, as part of its optimisation procedure .
+
+ The empirical analysis proceeds sequentially in order to identify the contribution of each method- ological extension . The goal is to evaluate how SCM and the augmented SCM handle a more naive donor pool with less researcher subjectivity . Comparing these methods and their estimated treatment effects may allow an assessment of  whether augmentation produces a more stable and less specification-sensitive counterfactual .
+
+ Andersson’s results serve as the baseline against which the following analyses are compared . The objective is not to critique the original findings, nor to demonstrate that alternative methods are superior . Instead, it becomes  possible to assess how methodological differences, particularly those arising from the limitations  of the SCM, influence the estimated treatment effects .
+
+ Andersson finds that introduction of the CO2 tax in Sweden led to a reduction in transport emissions . He attributes this pattern to changes in the overall tax structure rather than a diminishing effect of the carbon tax itself . The largest reduction in emissions occurs during the first decade following the introduction of a carbon tax .
+
+ Andersson's thesis treats the Swedish CO2 tax reform as the intervention of interest . The primary objective is not to assess the importance of each tax component, but to use the whole carbon tax as a case study for comparing synthetic  30 control methods . Andersson also examines  the individual contributions of the carbon tax and VAT .
+
+ Sweden exhibits the largest post-treatment  deterioration in fit relative to its pre-treatment fit . Andersson’s estimated treatment effect is robust within the standard SCM framework . The leave-one-out analysis sequentially removes each donor country and re-estimates the synthetic control .
+
+ Treatment fit, absence of  significant placebo effects prior to the policy intervention, the comparatively large treatment  effect relative to the donor countries, and the stability of the estimate under leave-one-out analysis . However, these diagnostics do not address  several methodological aspects inherent to the SCM estimator itself . The estimated  effect remains conditional on the specification of the donor pool, the selection of predictor variables and pre-treatment outcome lags .
+
+ The first extension considers the discretion-free benchmark proposed by Ferman et al. (2020) This specification includes the full pre-treatment outcome path (1960–1989) and excludes additional covariates . The benchmark therefore removes researcher discretion in predictor selection, which could be used to cherry-pick a model in order to observe a treatment effect . The estimated treatment effect is nearly identical to that obtained under Andersson’s original specification .
+
+ Sweden is the unit with the most pronounced treatment effect relative to its pre-treatment fit . Andersson selected only three lagged lags (1970, 1980, and 1989) This choice produces results that are virtually indistinguishable from a discretion-free specification using the entire pre-treated history . Sweden's treatment trajectory is similar to that of Ferman et al. (2020)
+
+ Denmark continues to receive the greatest weight and only minor changes in the  contribution of the remaining donor countries . Figure 4 reports the predictor weights assigned to the pre-treatment outcome lags under the two specifications . The optimisation places most weight on the 1989 and 1980 outcomes lags, with comparatively little weight assigned to 1970 .
+
+ Andersson’s choice  of 1970, 1980, and 1989 as predictor years was not a decisive determinant of the estimated  treatment effect . The robustness diagnostics largely mirror those obtained under Andersson's original specification . The only notable difference arises in the placebo-in-space test, where one donor  country exhibits a larger post/pre-treatment ratio than Sweden .
+
+ Andersson’s richer predictor specification may better distinguish Sweden from the placebo units, thereby strengthening the inferential evidence . Although  the estimated treatment effect remains unchanged, this slightly weakens the permutation-based evidence by making Sweden no longer the most extreme observation in the placebo distribution . The p-value based on the post/pre-treatment MSPE ratio increases from 0.10 to 0.27 .
+
+ Augmented Synthetic Control (ASCM)  Andersson also performs a sensitivity check using the full donor pool, including countries with  their own carbon taxes . Including these countries is likely to underestimate the effect of Sweden’s CO2 tax, since their own emissions may also have fallen following similar policy interventions .
+
+ Denmark receives the largest donor weight across specifications, while the relative weights assigned to the other donor countries remain broadly similar . The estimated treatment effects are highly similar across models, with  only minor divergence over time . The choice of estimation method and donor pool has only a limited effect on the point estimates .
+
+ ASCM weights remain very similar to Andersson’s results when using the restricted donor pool . When the extended donor pool is used, the weight  distribution remains similarly stable . This suggests that ASCM is less sensitive to the inclusion of weaker donor units and effectively regularises their influence .
+
+ SCM with the extended  donor pool achieves a worse pre-treatment fit than Andersson’s original specification (0.0018 vs 0.0012), whereas both ASCM models obtain the same, and best, pre-treated fit . This suggests that  ASCM is better able to preserve pre-treaty balance when the donor pool is  expanded .
+
+ Synthetic Difference-in-Differences (SDID) analyses are based on the restricted donor pool . Two models are estimated: one without covariates and one incorporating additional  covariates . The estimated treatment effects are presented in Figure 9, followed by the placebo-in time results . The remaining robustness checks are also presented in  Figure 10 .
+
+ The  robustness checks indicate that the specification without covariates performs well, with consistent results across the different tests . The synthetic  control deviates from observed Sweden during parts of the pre-treatment period, especially around 1970 and 1980 . The leave-one-out analysis shows  greater variation across specifications, although the estimated treatment effects generally follow similar treatment effects .
+
+ Sweden’s estimated treatment effect as the most extreme observation in the  placebo distribution . The differences between SCM and SDID stem from their distinct approaches to constructing counterfactual outcomes . SCM relies on a convex combination of donor units to approximate the  36   treated unit's outcome level . In contrast, SDID combines synthetic weighting with the DID framework .
+
+ 1989 receives almost  the entire time weight in both SDID specifications, indicating that the estimated counterfactual is  primarily constructed from a single pre-treatment period . This shows that SDID places much  importance on the outcome level and characteristics of the years immediately preceding the treatment period . However, comparisons with SCM are difficult, as the time weights are not directly comparable to the lagged outcome weights used in SCM .
+
+ The treatment effect is close to Andersson’s SCM estimate . This provides evidence that the effect of the carbon tax policy is not  dependent on the method used to estimate it . The findings suggest that the treatment effect of carbon tax policies is not dependent on how the method estimates it .
+
+ Andersson’s findings are robust to alternative synthetic control specifications . There are two main sources of subjectivity in the SCM frame-  work: the selection of pre-treatment predictors and the construction of the donor pool . The analysis shows that the main  researcher choices in SCM do not materially affect Andersson's estimated treatment effect in this application .
+
+ The FPP benchmark addresses the potential sensitivity arising from researcher discretion in predictor selection . By replacing Andersson’s selected outcome lags (1970, 1980, and 1989) with the full pre-treatment outcome path, the benchmark removes the need to select specific predictors . The resulting estimated treatment effect is virtually  identical to Andersson's original specification .
+
+ The extended donor pool provides a test of how sensitive the results are to the inclusion of less comparable donor units . The results suggest that donor pool choices  influence the quality of inference rather than the estimated treatment effect itself . The findings are also consistent with the independent replication study by Bonander et al. (2023)
+
+ Ferman et al. implement all seven benchmark specifications for Andersson’s analysis . The first benchmark specification is identical to the one used in this  thesis and yields the same estimated ATT of −0.27 metric tons of CO2 per capita . Sweden ranks first or second in all specifications except those using the extended donor pool .
+
+ The estimated ATT varies only modestly across the SCM and ASCM specifications, while the SDID specification without covariates produces an estimate of approximately -0.35 (see Table 3) The estimated treatment effect remains consistently negative, providing evidence that Andersson’s conclusions are not driven by the choice of SCM alone .
+
+ The greatest divergence between estimators occurs around the plateau beginning in the early 2000s, where differences in weighting schemes and identifying assumptions become more apparent . The timing and overall evolution of the treatment effect remain consistent across  estimators, reinforcing the conclusion that the principal impact of the Swedish CO2 tax is robust .
+
+ Comparing ASCM restricted and extended, the placebo-in-space looks similar to their SCM counterparts . The results suggest that donor pool construction remains important even when alternative estimators are used . The weighting structures estimated by SCM, ASCM, and SDID highlight that similar treatment effects can arise from fundamentally different approaches to constructing the counterfactual .
+
+ Andersson’s selection of 1970, 1980, and 1989 represents a reasonable simplification of the available pre-treatment information rather than an arbitrary specification choice . In contrast, SDID assigns almost all of its temporal weight (λ) to the final pre-treated year . This supports the conclusion that no single year dominates the prediction of Sweden's counterfactual. treatment period .
+
+ The results suggest that SCM is a reliable estimator in this application, and Andersson’s findings appear trustworthy . ASCM provides a useful safeguard when donor  pool uncertainty is greater, as it produces more stable weighting patterns under the extended  donor pool .
+
+ ASCM is a valuable complement to the traditional SCM framework, particularly when there is greater uncertainty regarding donor pool quality or composition . SDID, despite relying on a fundamentally different estimation strategy, produces treatment effects that are broadly consistent with those obtained using SCM . However, the results do not imply that ASCM can replace careful study design .
+
+ SDID combines unit and time weights to balance pre-treatment trends within a difference-in-differences framework . SCM is restricted to lie within the convex hull of the donor units . SDID is less dependent on this restriction, as it does not require an exact reconstruction of the treated unit’s pre treatment outcome level .
+
+ This thesis evaluated whether the estimated reduction in transport emissions following Sweden’s CO2 tax introduction is robust to alternative synthetic control specifications and estimators . SCM achieves a close pre-treatment  fit and provides a transparent donor-based counterfactual, making its level matching approach more credible than relying primarily on trend matching through SDID .
+
+ The FPP bench- mark shows that Andersson’s selection of pre-treatment outcome lags did not drive the estimated  effect, reducing concerns that researcher discretion in predictor selection generated a favourable result . expanding the donor pool had limited influence on the estimated treatment  effect .
+
+ Sweden’s CO2 tax  44   contributed to a substantial reduction in transport emissions . The direction, timing, and general magnitude of the estimated reduction are consistent across specifications . Questions regarding external validity remain, questions about external validity of the study remain . This  analysis focuses on a single policy case and identifies the effect of Sweden's tax .
+
+ The findings should not be interpreted as evidence for the effect of carbon  taxation on Sweden’s total emissions, as this would require accounting for differences in various  sectors, particularly tax exemptions affecting industry . The estimated effect may not  generalise directly to other countries, as the response to a similar carbon price increase depends  on country-specific economic context .
+
+ There is a need for more formal approaches to determine what constitutes an appropriate donor pool and covariate  selection . Such procedures could reduce researcher subjectivity and potentially limit the risk of cherry-picking results . Synthetic control was not designed as a purely mechanical  estimation method. Researcher discretion and subject knowledge remain important components of credible applications.
+
+ Andersson’s results are trustworthy specifically due to the subject knowledge incorporated into his model . Andersson's results were trustworthy due to  subject knowledge that Andersson had incorporated into the model . The economic costs of conflict is a case study of the Basque country .
+
+ The state of applied econometrics: Causality and policy evaluation . Andersson, J. J. Andersson and Athey (2019) Carbon taxes and CO2 emissions: Sweden as a case study . Ben-Michael, E. Feller, A., & Rothstein (2026) Augsynth: Augmented synthetic control method .
+
+ The Swedish carbon dioxide tax: Effects on biofuel use and carbon dioxide  emissions . Andersson (2019): A replication report from the toronto replication games (I4R Discussion Paper Series No. 26) Bohlin, F. Doudchenko, N., & Imbens, G. W. (2024). On synthetic difference-in-differences and related estimation methods in Stata .
+
+ Ferman, B., Pinto, C., & Possebom, V. (2020). Cherry picking with synthetic controls . European Commission (2026) about the EU emissions trading system . Kranz, S. (2022) Synthetic difference-in-differences with time-varying covariates .
+
+ Exclusions from the initial 25-country OECD Sample include Finland, Norway, Netherlands and the Netherlands . Large changes to fuel taxation during the sample period Marked increase in fuel taxes during sample period Germany, Italy, Italy and Italy . Exclusion includes own carbon tax covering transport sector Finland, Netherlands, Norway and Netherlands .
+
+ Taxation tourism distorting emissions data distorting emission data . Neighbouring countries raised fuel taxes in 1999; diesel sales 150% higher in 2005 than a decade earlier . Ireland per capita emissions far below all other sample countries throughout pre-treatment period . Celtic Tiger expansion doubled GDP per capita and transport CO2 during post-treatment .
+
+ Figure 1: Robustness diagnostics for Andersson’s SCM specification on the restricted 15-country sample . Placebo-in-time tests at 1970 and 1980 (c-d), placebo-in space test (e), and leave-one-out donor sensitivity (f)
+
+ Figure 2: Treatment effect and robustness diagnostics for the Ferman, Pinto and Possebom (2020) discretion-free benchmark specification . Using all pre-treatment years as predictors on the restricted sample: baseline path and gap (a-b), placebo-in-time tests at 1970 and 1980 (c-d) Placebo in time, 1970, 1980 (e), placebo in space test, and leave-one-out donor sensitivity (f)
+
+ Figure 3: Donor country weights across Andersson’s specification and the FPP discretion-free benchmark . Figure 4: Predictor (V-matrix) weights were compared across the Andersson specification . Canada, Portugal, Japan, France, Spain, Iceland, Switzerland, Switzerland and the United States were found to be more robust .
+
+ Figure 5: ASCM path and gap compared to SCM: plots across the restricted and full samples . (a) and the FPP discretion-free benchmark (b) SCM predictor weights are compared to FPP benchmark predictor weights . Figure 6: ASM donor country weights by method .
+
+ ASCM (full sample) is shown for reference (a-b), followed by ASCM restricted (c-d) and ASCM full sample (e-f) each tested at fictitious treatment dates of 1970 and 1980 . The donor country was Portugal, Ireland, Canada, France, Iceland, Turkey, Denmark, Ireland and the U.S.
+
+ Figure 8: ASCM placebo-in-space and leave-one-out robustness . SCM (full sample) is shown for reference (a-b), followed by ASCM restricted (c-d) and ASCM full sample (e-f)
+
+ Placebo In Space Test (placebo in space) (e) ASCM (full), placebo in space  56 (f) (f), leave-one-out  −1.0−0.50.51.00.51 . (restricted) (restricted), leave one-out) (E) ASCS (full) (Full Sample) (full Sample)) (F) (c) ASCM (full): Placebo in Space Test0123
+
+ Sweden vs. SyntheticSolid black = observed Sweden.−0.40.00.419601970198019902000YearCO2 (metric tons per capita) Placebo In Time: Placebo. In Time 1980012319601123191901123010101030101990 yearCO2 . In time 1970, placebo in time 1970 was 57%, with no covariates, and placebo in 1980 .
+
+ Figure 10: SDID placebo-in-space and leave-one-out effect-curve robustness . The raw and covariate-adjusted specifications were compared to those with and without covariates . With covariates, the average ATT (CO2 per capita) was 58 -1.0−0.50.51.00.019601970198019902000YearCO2 (metric tons)
+
+ Figure 13: MSPE ratio test across methods . Bars show the post/pre-treatment ratio for each donor unit sorted by rank within each method . Sweden is highlighted in red; Sweden highlights in the analysis of Sweden . Iceland, Portugal, Spain and Portugal are the most common donor country weights .
+
+ Table 2: Summary of average treatment effect estimates and placebo-in-space inference across all reported estimation methods . N units and p-values are reported for both the untrimmed ratio test and the 20x pre-MSPE exclusion rule . Table 3: Average treatment effect (ATT) and MSPE ratio for each estimation method .
+
+ I have prepared the present final thesis paper independently, without unauthorized outside assistance, in compliance with the general principles of good scientific practice, and without using any sources and aids other than those specified . I have clearly labelled the texts, ideas, concepts, graphics, etc. taken directly or indirectly from external sources in my explanations as such and have provided complete references to the respective source .
+
+ I confirm that I have listed all AI-supported tools used and have explained and reflected on their use . The use of machine-generated content does not guarantee its quality and accuracy . I am fully responsible for the adoption of any tool I have used . The final thesis paper has not yet been submitted and/or published in the same or a similar form as an examination .
+
+ R-code help: using packages by interpreting the documentation . Claude Chapter 3: Methodology 10 Generating LaTeX code for equations based on word descriptions and papers .  ChatGPT All 10 Help with text formatting. Drafting text based on bulletpoints and ideas .
+
